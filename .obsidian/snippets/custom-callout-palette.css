@@ -1,0 +1,242 @@
+/*
+ * Custom callout palette
+ * Updated 2026-07-03 for current Obsidian Insider callout behavior.
+ *
+ * Obsidian now accepts any valid CSS color for --callout-color.
+ * Use rgb(...) or hex colors here instead of legacy bare RGB triplets.
+ * Obsidian also supports native lucide icons through --callout-icon,
+ * so this snippet avoids embedded SVG data URLs.
+ */
+
+.theme-light {
+  --RedRGB: rgb(210, 15, 57);
+  --OrangeRGB: rgb(254, 100, 11);
+  --GoldRGB: rgb(223, 142, 29);
+  --GreenRGB: rgb(64, 160, 43);
+  --BlueRGB: rgb(30, 102, 245);
+  --TealRGB: rgb(148, 226, 213);
+  --PurpleRGB: rgb(203, 166, 247);
+}
+
+.theme-dark {
+  --RedRGB: rgb(248, 105, 117);
+  --OrangeRGB: rgb(253, 155, 85);
+  --GoldRGB: rgb(248, 202, 94);
+  --GreenRGB: rgb(166, 227, 161);
+  --BlueRGB: rgb(137, 180, 250);
+  --TealRGB: rgb(148, 226, 213);
+  --PurpleRGB: rgb(203, 166, 247);
+}
+
+/* Red */
+.callout[data-callout="evaluation-bad"] {
+  --callout-color: var(--RedRGB);
+  --callout-icon: lucide-arrow-down-left;
+}
+
+.callout[data-callout="bug"] {
+  --callout-color: var(--RedRGB);
+  --callout-icon: lucide-bug;
+}
+
+.callout[data-callout="danger"] {
+  --callout-color: var(--RedRGB);
+  --callout-icon: lucide-skull;
+}
+
+.callout[data-callout="error"] {
+  --callout-color: var(--RedRGB);
+  --callout-icon: lucide-x-circle;
+}
+
+.callout[data-callout="fail"] {
+  --callout-color: var(--RedRGB);
+  --callout-icon: lucide-x-circle;
+}
+
+.callout[data-callout="failure"] {
+  --callout-color: var(--RedRGB);
+  --callout-icon: lucide-file-x;
+}
+
+.callout[data-callout="missing"] {
+  --callout-color: var(--RedRGB);
+  --callout-icon: lucide-file-question;
+}
+
+.callout[data-callout="urgent"] {
+  --callout-color: var(--RedRGB);
+  --callout-icon: lucide-alert-circle;
+}
+
+
+/* Orange */
+.callout[data-callout="alert"] {
+  --callout-color: var(--OrangeRGB);
+  --callout-icon: lucide-siren;
+}
+
+.callout[data-callout="important"] {
+  --callout-color: var(--OrangeRGB);
+  --callout-icon: lucide-pin;
+}
+
+.callout[data-callout="to-do"] {
+  --callout-color: var(--OrangeRGB);
+  --callout-icon: lucide-list-checks;
+}
+
+
+/* Gold */
+.callout[data-callout="assessment-neutral"] {
+  --callout-color: var(--GoldRGB);
+  --callout-icon: lucide-minus-circle;
+}
+
+.callout[data-callout="attention"] {
+  --callout-color: var(--GoldRGB);
+  --callout-icon: lucide-alert-circle;
+}
+
+.callout[data-callout="caution"] {
+  --callout-color: var(--GoldRGB);
+  --callout-icon: lucide-alert-triangle;
+}
+
+.callout[data-callout="inspect"] {
+  --callout-color: var(--GoldRGB);
+  --callout-icon: lucide-search;
+}
+
+.callout[data-callout="hint"] {
+  --callout-color: var(--GoldRGB);
+  --callout-icon: lucide-star;
+}
+
+.callout[data-callout="stuck"] {
+  --callout-color: var(--GoldRGB);
+  --callout-icon: lucide-help-circle;
+}
+
+
+/* Green */
+.callout[data-callout="completed-tasks"] {
+  --callout-color: var(--GreenRGB);
+  --callout-icon: lucide-check-square;
+}
+
+.callout[data-callout="evaluation-good"] {
+  --callout-color: var(--GreenRGB);
+  --callout-icon: lucide-arrow-up-right;
+}
+
+.callout[data-callout="goal"] {
+  --callout-color: var(--GreenRGB);
+  --callout-icon: lucide-target;
+}
+
+.callout[data-callout="success"] {
+  --callout-color: var(--GreenRGB);
+  --callout-icon: lucide-check-circle;
+}
+
+.callout[data-callout="tip"] {
+  --callout-color: var(--GreenRGB);
+  --callout-icon: lucide-sparkles;
+}
+
+
+/* Blue */
+.callout[data-callout="abstract"] {
+  --callout-color: var(--BlueRGB);
+  --callout-icon: lucide-align-left;
+}
+
+.callout[data-callout="faq"] {
+  --callout-color: var(--BlueRGB);
+  --callout-icon: lucide-help-circle;
+}
+
+.callout[data-callout="info"] {
+  --callout-color: var(--BlueRGB);
+  --callout-icon: lucide-info;
+}
+
+.callout[data-callout="link"] {
+  --callout-color: var(--BlueRGB);
+  --callout-icon: lucide-link;
+}
+
+.callout[data-callout="note"] {
+  --callout-color: var(--BlueRGB);
+  --callout-icon: lucide-file-edit;
+}
+
+
+/* Teal */
+.callout[data-callout="calculation"] {
+  --callout-color: var(--TealRGB);
+  --callout-icon: lucide-calculator;
+}
+
+.callout[data-callout="definition"] {
+  --callout-color: var(--TealRGB);
+  --callout-icon: lucide-book-open;
+}
+
+.callout[data-callout="equation"] {
+  --callout-color: var(--TealRGB);
+  --callout-icon: lucide-sigma;
+}
+
+.callout[data-callout="quote"] {
+  --callout-color: var(--TealRGB);
+  --callout-icon: lucide-quote;
+}
+
+.callout[data-callout="reference"] {
+  --callout-color: var(--TealRGB);
+  --callout-icon: lucide-book-marked;
+}
+
+.callout[data-callout="review"] {
+  --callout-color: var(--TealRGB);
+  --callout-icon: lucide-list;
+}
+
+.callout[data-callout="rule"] {
+  --callout-color: var(--TealRGB);
+  --callout-icon: lucide-ruler;
+}
+
+
+/* Purple */
+.callout[data-callout="advanced"] {
+  --callout-color: var(--PurpleRGB);
+  --callout-icon: lucide-crown;
+}
+
+.callout[data-callout="decision"] {
+  --callout-color: var(--PurpleRGB);
+  --callout-icon: lucide-scale;
+}
+
+.callout[data-callout="idea"] {
+  --callout-color: var(--PurpleRGB);
+  --callout-icon: lucide-lightbulb;
+}
+
+.callout[data-callout="inspiration"] {
+  --callout-color: var(--PurpleRGB);
+  --callout-icon: lucide-scan-search;
+}
+
+.callout[data-callout="reflection"] {
+  --callout-color: var(--PurpleRGB);
+  --callout-icon: lucide-mirror;
+}
+
+.callout[data-callout="thought"] {
+  --callout-color: var(--PurpleRGB);
+  --callout-icon: lucide-brain;
+}
