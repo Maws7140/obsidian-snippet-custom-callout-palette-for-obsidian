@@ -71,6 +71,9 @@ environment:
   theme: "Minimal"
   os: "Windows"
 files:
+  - path: ".obsidian/snippets/custom-callout-palette.css"
+    type: css
+    size: 5297
 ---
 
 # Custom Callout Palette for Obsidian
